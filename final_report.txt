@@ -1,0 +1,85 @@
+================================================================================
+TRAFFIC CRASH SEVERITY PREDICTION - FINAL REPORT
+Linear Models vs Tree-Based Models
+================================================================================
+
+1. DATASET SUMMARY
+--------------------------------------------------------------------------------
+Total samples: 10000
+Training samples: 8000
+Test samples: 2000
+Number of features: 26
+
+Severity Distribution:
+  Minor: 4275 (42.8%)
+  Moderate: 3600 (36.0%)
+  Severe: 1677 (16.8%)
+  Fatal: 448 (4.5%)
+
+2. MODEL PERFORMANCE
+--------------------------------------------------------------------------------
+
+1. Logistic Regression
+   Accuracy:  0.6630
+   Precision: 0.6598
+   Recall:    0.6630
+   F1-Score:  0.6589
+   ROC-AUC:   0.8363
+
+2. Random Forest
+   Accuracy:  0.6475
+   Precision: 0.6533
+   Recall:    0.6475
+   F1-Score:  0.6392
+   ROC-AUC:   0.8265
+
+3. XGBoost
+   Accuracy:  0.6385
+   Precision: 0.6360
+   Recall:    0.6385
+   F1-Score:  0.6328
+   ROC-AUC:   0.8295
+
+4. Decision Tree
+   Accuracy:  0.6045
+   Precision: 0.6000
+   Recall:    0.6045
+   F1-Score:  0.5993
+   ROC-AUC:   0.7801
+
+5. Linear SVM
+   Accuracy:  0.6115
+   Precision: 0.5972
+   Recall:    0.6115
+   F1-Score:  0.5885
+
+3. BEST MODEL
+--------------------------------------------------------------------------------
+Model: Logistic Regression
+F1-Score: 0.6589
+Accuracy: 0.6630
+
+4. CONCLUSIONS
+--------------------------------------------------------------------------------
+Best Linear Model: Logistic Regression (F1: 0.6589)
+Best Tree Model: Random Forest (F1: 0.6392)
+
+✓ Linear Models perform competitively
+  Reasons:
+  - Data has strong linear patterns
+  - More interpretable results
+  - Faster training time
+
+5. RECOMMENDATIONS
+--------------------------------------------------------------------------------
+For Production Deployment: Logistic Regression
+  - Highest F1-Score: 0.6589
+  - Best Recall: 0.6630 (critical for safety)
+
+For Interpretability: Logistic Regression
+  - Clear feature coefficients
+  - Easy to explain to stakeholders
+
+================================================================================
+END OF REPORT
+================================================================================
