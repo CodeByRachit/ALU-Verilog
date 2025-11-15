@@ -1,0 +1,173 @@
+Traffic Crash Severity – Trees vs Linear Models 
+
+This project compares two major machine learning model families—Linear Models and 
+Tree-Based Models— 
+
+to determine which performs better for predicting Traffic Crash Severity. 
+
+---------------------------------------- 
+
+1. Introduction 
+
+---------------------------------------- 
+
+Traffic crash severity prediction helps improve road safety, emergency response, and 
+policy-making.  
+
+In this project, severity is classified into levels such as minor, serious, or fatal. 
+
+The goal is to evaluate: 
+
+• Linear Models (Logistic Regression, Linear SVM) 
+
+• Tree-Based Models (Decision Tree, Random Forest, XGBoost) 
+
+and identify which model type works best under different scenarios. 
+
+---------------------------------------- 
+
+2. Dataset 
+
+---------------------------------------- 
+
+You can use public datasets like: 
+
+• US Accident Dataset (Kaggle) 
+
+• NHTSA Crash Data 
+
+• Road Accident Severity Dataset (Kaggle) 
+
+ 
+ 
+ 
+ 
+ 
+Common features include: 
+
+• Weather and road conditions 
+
+• Light condition 
+
+• Vehicle/driver factors 
+
+• Speed and location 
+
+Target variable: Crash Severity (binary or multi-class) 
+
+---------------------------------------- 
+
+3. Data Preprocessing 
+
+---------------------------------------- 
+
+Key preprocessing steps: 
+
+• Remove irrelevant fields (case ID, police notes, street names) 
+
+• Handle missing values 
+
+• Encode categorical variables (One-Hot Encoding) 
+
+• Train-test split (80/20) 
+
+---------------------------------------- 
+
+4. Models Used 
+
+---------------------------------------- 
+
+Linear Models: 
+
+• Logistic Regression 
+
+• Linear SVM 
+
+Tree-Based Models: 
+
+ 
+ 
+ 
+ 
+ 
+• Decision Tree 
+
+• Random Forest 
+
+• XGBoost (optional but highly accurate) 
+
+---------------------------------------- 
+
+5. Evaluation Metrics 
+
+---------------------------------------- 
+
+Models are compared using: 
+
+• Accuracy 
+
+• Precision & Recall 
+
+• F1 Score 
+
+• ROC–AUC 
+
+• Confusion Matrix 
+
+Recall is crucial because misclassifying a severe crash as non-severe is dangerous. 
+
+---------------------------------------- 
+
+6. Results & Comparison 
+
+---------------------------------------- 
+
+Tree-Based Models perform better because they capture: 
+
+• Non-linear relationships 
+
+• Feature interactions 
+
+• Complex patterns in categorical features 
+
+Linear Models perform well when: 
+
+• Data is mostly numerical 
+
+ 
+ 
+ 
+ 
+• Relationships are linear 
+
+• Interpretability is required 
+
+• Training must be very fast 
+
+---------------------------------------- 
+
+7. Conclusion 
+
+---------------------------------------- 
+
+Tree-Based Models (especially Random Forest and XGBoost) achieve the highest accuracy 
+and recall, 
+
+making them ideal for real-world crash prediction applications. 
+
+Linear Models are useful when interpretability is important or when the dataset is 
+extremely large. 
+
+---------------------------------------- 
+
+Best Choice: 
+
+• For safety-critical predictions → Random Forest / XGBoost 
+
+• For simple, explainable results → Logistic Regression 
+
+ 
+ 
+ 
+ 
+
